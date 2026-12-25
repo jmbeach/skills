@@ -12,6 +12,14 @@ The VAT backlog lives in its **own git repository** cloned into `backlog/`, whic
 - **Reading the backlog** (Priority 4, and the "associated backlog item" check in Merge PR's): refresh the satellite first with `git -C backlog pull --ff-only`, then read `backlog/backlog.md`.
 - **Mutating the backlog** (claim/`start`, `done`, `sync`): always go through the `/vat` skill. When it detects the nested `backlog/.git`, vat drives the satellite's git itself with an atomic first-push-wins claim loop, landing each change as its own commit + push in the backlog repo.
 
+## Talking to the color sessions
+
+The routines hand work to the Claude Code session in each color worktree with `gbiv fleet`, which needs a running `gbiv start` daemon. If the daemon isn't running, ask the user to start it.
+
+- `gbiv fleet status` — survey every color's pane
+- `gbiv fleet get <color>` — detail on one color's pane; check it before sending so you don't interrupt work in progress
+- `gbiv fleet send <color> "<text>"` — send text + Enter to one color's pane
+
 # Priority 1 - Unblock Existing PR's
 
 Look at all of the open PR's in the current repo in ascending order by PR number. For each one, go through the following tasks:

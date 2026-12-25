@@ -5,7 +5,7 @@ DEFINITION of "unaddressed feedback": a PR qualifies if it has one or more revie
 1) Determine if there is color slot available for the work in GBIV.md - meaning the PR in question is already assigned a color (red, orange, yellow, green, blue, indigo, violet) or can be (one of those colors isn't already assigned).
    1a) If not assigned already, assign the next available color in ROYGBIV order and tell the user to run "gbiv tmux sync" before proceding.
 
-2) Use roy to tell the associated color's claude code instance to address PR feedback using the following logic:
+2) Use `gbiv fleet send <color> "<text>"` to tell the associated color's claude code instance to address PR feedback using the following logic:
 
 STEPS:
 
