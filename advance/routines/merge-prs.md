@@ -6,4 +6,4 @@ A qualifying PR (for the merge) is one that (a) has received feedback, (b) has a
 
 2) After merge, use the /vat skill to mark the completed item done (`vat done <id>`), which also strips `[blocked-by:<id>]` from any work it was blocking.
 
-The backlog is a **satellite repo** (`github.com/jmbeach/gbiv-backlog`, cloned into `backlog/`) — refresh it first with `git -C backlog pull --ff-only`. This `vat done` is committed and pushed to `gbiv-backlog` by vat's atomic claim loop; it is NOT part of the code PR you just merged, and no backlog files should appear in the main repo.
+The backlog is a **satellite repo** (cloned into `backlog/`) — refresh it first with `git -C backlog pull --ff-only`. This `vat done` is committed and pushed to the backlog repo by vat's atomic claim loop; it is NOT part of the code PR you just merged, and no backlog files should appear in the main repo.

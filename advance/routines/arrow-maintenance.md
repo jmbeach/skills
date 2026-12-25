@@ -3,7 +3,7 @@ If user decides that they want to run arrow maintenance for the health of the co
 1) Determine if there is color slot available for the work in GBIV.md for performing arrow maintenance
    1a) If not assigned already, assign the next available color in ROYGBIV order and tell the user to run "gbiv tmux sync" before proceding.
 
-2) Use roy to tell the associated color's claude code instance to run arrow maintenance using the following logic:
+2) Use `gbiv fleet send <color> "<text>"` to tell the associated color's claude code instance to run arrow maintenance using the following logic:
 
 
 Run the /arrow-maintenance audit-and-update pass, apply all unambiguous fixes in place, then publish the result through a SINGLE reusable arrow-maintenance PR. Rules:
