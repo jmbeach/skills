@@ -8,4 +8,4 @@ Skills I use on a daily basis (at least the ones I feel are worth sharing):
 
 ## [/resume-in-cloud](./resume-in-cloud/SKILL.md)
 
-[/resume-in-cloud](./resume-in-cloud/SKILL.md) skill picks up a disconnected Claude Code Remote Control session from a fresh cloud session. It asks which session to resume, reads its transcript, recaps where things stopped, and offers to rebuild changes that never reached GitHub. Experimental: it hasn't been tested in a cloud session yet.
+[/resume-in-cloud](./resume-in-cloud/SKILL.md) skill picks up a disconnected Claude Code Remote Control session from a fresh cloud session. It asks which session to resume, reads its transcript, recaps where things stopped, and offers to rebuild changes that never reached GitHub.
