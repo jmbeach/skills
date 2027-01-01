@@ -9,3 +9,7 @@ Skills I use on a daily basis (at least the ones I feel are worth sharing):
 ## [/resume-in-cloud](./resume-in-cloud/SKILL.md)
 
 [/resume-in-cloud](./resume-in-cloud/SKILL.md) skill picks up a disconnected Claude Code Remote Control session from a fresh cloud session. It asks which session to resume, reads its transcript, recaps where things stopped, and offers to rebuild changes that never reached GitHub.
+
+## [/invented-terms](./invented-terms/SKILL.md)
+
+[/invented-terms](./invented-terms/SKILL.md) skill finds the made-up terms in a project's documentation and defines each one in plain language. It then helps you decide whether to keep it, rename it, swap it for a well-known term, or drop it. Kept terms go in a shared glossary, and your decisions are saved so later runs skip them.
